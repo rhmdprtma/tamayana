@@ -24,8 +24,8 @@ jobs:
 
       - name: Configure Git
         run: |
-          git config user.name "tamayana"
-          git config user.email "tamayana@gmail.com"
+          git config user.name "rhmdprtma"
+          git config user.email "rahmadpratama282@gmail.com"
           # GANTI INI PAKE EMAIL GITHUB LU YANG ASLI BUNG!
 
       - name: Commit changes
